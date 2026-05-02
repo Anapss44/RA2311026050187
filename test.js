@@ -206,12 +206,21 @@ async function testMultipleLogs(token) {
   logStep(4, "Sending multiple log entries (various levels and packages)");
 
   const logEntries = [
+
     { stack: "frontend", level: "debug", package: "hook", message: "useAuth hook mounted — testing debug level" },
     { stack: "frontend", level: "info", package: "component", message: "Login button clicked — testing info level" },
     { stack: "frontend", level: "warn", package: "page", message: "Form validation warning — testing warn level" },
     { stack: "frontend", level: "error", package: "api", message: "API request failed with 500 — testing error level" },
     { stack: "frontend", level: "fatal", package: "state", message: "Critical state corruption — testing fatal level" },
     { stack: "frontend", level: "info", package: "style", message: "Theme switched to dark mode — testing style package" },
+
+    { stack: "frontend", level: "debug",  package: "hook",      message: "useAuth hook mounted — testing debug level" },
+    { stack: "frontend", level: "info",   package: "component", message: "Login button clicked — testing info level" },
+    { stack: "frontend", level: "warn",   package: "page",      message: "Form validation warning — testing warn level" },
+    { stack: "frontend", level: "error",  package: "api",       message: "API request failed with 500 — testing error level" },
+    { stack: "frontend", level: "fatal",  package: "state",     message: "Critical state corruption — testing fatal level" },
+    { stack: "frontend", level: "info",   package: "style",     message: "Theme switched to dark mode — testing style package" },
+
   ];
 
   let successCount = 0;
